@@ -9,6 +9,7 @@
   "iosdownloadUrl": "https://github.com/youngbi/vaxapp/releases/download/NewUpdate/VaxPlayer.ipa",
   "CloseApp": 0,
   "minSupportedVersionCode": 101,
+  "minSupportedVersionCodeios": 101,
   "isAppActive": true,
   "vaxVersion": "1.1.0",
   "vaxUrl": "https://github.com/youngbi/vaxapp/releases/download/NewUpdate/core_decryptors.vax"
