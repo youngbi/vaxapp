@@ -8,7 +8,7 @@
   "ApplereleaseNotes": "- Update giao diện\n- Fix các bug mới tìm thấy",
   "iosdownloadUrl": "https://github.com/youngbi/vaxapp/releases/download/NewUpdate/VaxPlayer.ipa",
   "CloseApp": 0,
-  "minSupportedVersionCode": 101,
+  "minSupportedVersionCode": 104,
   "minSupportedVersionCodeios": 101,
   "isAppActive": true,
   "vaxVersion": "1.1.0",
