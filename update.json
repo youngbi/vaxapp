@@ -1,15 +1,15 @@
 {
   "latestVersionCode": 104,
   "latestVersionName": "2.0.4",
-  "latestVersionCodeios": 101,
-  "latestVersionNameios": "2.0.1",
+  "latestVersionCodeios": 103,
+  "latestVersionNameios": "2.0.3",
   "releaseNotes": "- Giảm thời gian đổi thiết bị khi full xuống 2 giờ\n- Tối ưu hiệu năng giúp app chạy mượt, mát máy hơn và sửa nhiều lỗi",
   "downloadUrl": "https://github.com/youngbi/vaxapp/releases/download/NewUpdate/VaxPlayer.apk",
   "ApplereleaseNotes": "- Update giao diện\n- Fix các bug mới tìm thấy",
   "iosdownloadUrl": "https://github.com/youngbi/vaxapp/releases/download/NewUpdate/VaxPlayer.ipa",
   "CloseApp": 0,
   "minSupportedVersionCode": 104,
-  "minSupportedVersionCodeios": 101,
+  "minSupportedVersionCodeios": 103,
   "isAppActive": true,
   "vaxVersion": "1.1.0",
   "vaxUrl": "https://github.com/youngbi/vaxapp/releases/download/NewUpdate/core_decryptors.vax"
