@@ -1,7 +1,7 @@
 {
-    "latestVersionCode": 18,
-    "latestVersionName": "1.0.18",
-    "releaseNotes": "- Fix lỗi vuốt để lật trang\n- Thêm thống kê đọc, nghe truyện theo phân vai nam nữ\n- Thêm tính năng tải truyện offline để nghe với giọng đọc online\n- Thêm nhập, xuất xóa bộ lọc rác",
+    "latestVersionCode": 19,
+    "latestVersionName": "1.0.19",
+    "releaseNotes": "- Thêm 500 giọng Tts Offline\n- Thêm thống kê đọc, nghe truyện theo phân vai nam nữ\n- Thêm tính năng tải truyện offline để nghe với giọng đọc online\n- Thêm nhập, xuất xóa bộ lọc rác",
     "downloadUrl": "https://github.com/youngbi/vaxapp/releases/download/NewUpdate/TtsReader.apk",
     "latestVersionCodeiOs": 16,
     "latestVersionNameiOs": "1.0.16",
