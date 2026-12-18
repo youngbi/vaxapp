@@ -1,6 +1,6 @@
 {
-  "latestVersionCode": 105,
-  "latestVersionName": "2.0.5",
+  "latestVersionCode": 106,
+  "latestVersionName": "2.0.6",
   "latestVersionCodeios": 103,
   "latestVersionNameios": "2.0.3",
   "releaseNotes": "- Update thêm nhiều giọng offline\n- Giảm thời gian đổi thiết bị khi full xuống 2 giờ\n- Tối ưu hiệu năng giúp app chạy mượt, mát máy hơn và sửa nhiều lỗi",
