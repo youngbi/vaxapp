@@ -5,7 +5,7 @@
   "latestVersionNameios": "2.0.3",
   "releaseNotes": "- Update thêm nhiều giọng offline\n- Giảm thời gian đổi thiết bị khi full xuống 2 giờ\n- Tối ưu hiệu năng giúp app chạy mượt, mát máy hơn và sửa nhiều lỗi",
   "downloadUrl": "https://github.com/youngbi/vaxapp/releases/download/NewUpdate/VaxPlayer.apk",
-  "ApplereleaseNotes": "- Update giao diện\n- Fix các bug mới tìm thấy",
+  "ApplereleaseNotes": "- Update bảo mật\n- Fix các bug mới tìm thấy",
   "iosdownloadUrl": "https://github.com/youngbi/vaxapp/releases/download/NewUpdate/VaxPlayer.ipa",
   "CloseApp": 0,
   "minSupportedVersionCode": 106,
