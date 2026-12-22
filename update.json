@@ -1,6 +1,6 @@
 {
-  "latestVersionCode": 107,
-  "latestVersionName": "2.0.7",
+  "latestVersionCode": 108,
+  "latestVersionName": "2.0.8",
   "latestVersionCodeios": 104,
   "latestVersionNameios": "2.0.4",
   "releaseNotes": "- Thêm nhiều giọng lồng tiếng phim offline\n- Tối ưu hiệu năng giúp app chạy mượt, mát máy hơn và sửa nhiều lỗi",
@@ -8,7 +8,7 @@
   "ApplereleaseNotes": "- Update bảo mật\n- Fix các bug mới tìm thấy",
   "iosdownloadUrl": "https://github.com/youngbi/vaxapp/releases/download/NewUpdate/VaxPlayer.ipa",
   "CloseApp": 0,
-  "minSupportedVersionCode": 107,
+  "minSupportedVersionCode": 108,
   "minSupportedVersionCodeios": 104,
   "isAppActive": true,
   "vaxVersion": "1.1.1",
