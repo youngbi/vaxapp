@@ -1,8 +1,8 @@
 {
   "latestVersionCode": 108,
   "latestVersionName": "2.0.8",
-  "latestVersionCodeios": 104,
-  "latestVersionNameios": "2.0.4",
+  "latestVersionCodeios": 105,
+  "latestVersionNameios": "2.0.5",
   "releaseNotes": "- Thêm nhiều giọng lồng tiếng phim offline\n- Tối ưu sâu hiệu năng giúp app chạy nhanh gấp 5 lần, mát máy hơn và sửa nhiều lỗi",
   "downloadUrl": "https://github.com/youngbi/vaxapp/releases/download/NewUpdate/VaxPlayer.apk",
   "ApplereleaseNotes": "- Update bảo mật\n- Fix các bug mới tìm thấy",
