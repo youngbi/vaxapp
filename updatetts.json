@@ -3,8 +3,8 @@
     "latestVersionName": "1.0.22",
     "releaseNotes": "- Fix bug tìm được\n- Tối ưu nhiệt độ thiết bị với các giọng đọc Offline\n- Thêm 794 giọng Offline nghe bét nhè chè đỗ đen\n- Thêm nhập, xuất xóa bộ lọc rác",
     "downloadUrl": "https://github.com/youngbi/vaxapp/releases/download/NewUpdate/TtsReader.apk",
-    "latestVersionCodeiOs": 16,
-    "latestVersionNameiOs": "1.0.16",
-    "releaseNotesiOs": "- Thêm tính năng tải truyện offline để nghe với giọng đọc online\n- Thêm các giọng đọc mới\n- Thêm nhập, xuất xóa bộ lọc rác\n- Tối ưu tốc độ ứng dụng",
+    "latestVersionCodeiOs": 17,
+    "latestVersionNameiOs": "1.0.17",
+    "releaseNotesiOs": "- Thêm nhiều giọng đọc mới\n- Tối ưu nhiệt độ với các giọng offline\n- Tối ưu tốc độ ứng dụng",
     "downloadUrliOs": "https://github.com/youngbi/vaxapp/releases/download/NewUpdate/TtsReader.ipa"
 }
