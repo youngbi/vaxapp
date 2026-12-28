@@ -11,6 +11,6 @@
   "minSupportedVersionCode": 108,
   "minSupportedVersionCodeios": 106,
   "isAppActive": true,
-  "vaxVersion": "1.1.1",
+  "vaxVersion": "1.1.2",
   "vaxUrl": "https://github.com/youngbi/vaxapp/releases/download/NewUpdate/core_decryptors.vax"
 }
