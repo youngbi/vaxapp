@@ -5,7 +5,7 @@
   "latestVersionNameios": "2.0.8",
   "releaseNotes": "- Thêm nhiều giọng lồng tiếng phim offline\n- Tối ưu sâu hiệu năng giúp app chạy nhanh gấp 5 lần, mát máy hơn và sửa nhiều lỗi",
   "downloadUrl": "https://github.com/youngbi/vaxapp/releases/download/NewUpdate/VaxPlayer.apk",
-  "ApplereleaseNotes": "- Thêm giọng Tts Vip online\n- Thêm thư viện lồng tiếng AI online\n- Lưu ý càì plugin rồi vào mục AI trong cài đặt để chọn\n- Fix lỗi một số nguồn phim",
+  "ApplereleaseNotes": "- Thêm giọng Tts Vip online\n- Thêm thư viện lồng tiếng AI online\n- Lưu ý cài plugin rồi vào mục AI trong cài đặt để chọn\n- Fix lỗi một số nguồn phim",
   "iosdownloadUrl": "https://github.com/youngbi/vaxapp/releases/download/NewUpdate/VaxPlayer.ipa",
   "CloseApp": 0,
   "minSupportedVersionCode": 108,
