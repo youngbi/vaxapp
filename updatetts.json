@@ -1,7 +1,7 @@
 {
-    "latestVersionCode": 22,
-    "latestVersionName": "1.0.22",
-    "releaseNotes": "- Fix bug tìm được\n- Tối ưu nhiệt độ thiết bị với các giọng đọc Offline\n- Thêm 794 giọng Offline nghe bét nhè chè đỗ đen\n- Thêm nhập, xuất xóa bộ lọc rác",
+    "latestVersionCode": 23,
+    "latestVersionName": "1.0.23",
+    "releaseNotes": "- Thêm 91 giọng Tts Vip online miễn phí\n- Tối ưu nhiệt độ thiết bị với các giọng đọc Offline\n- Thêm 794 giọng Offline nghe bét nhè chè đỗ đen",
     "downloadUrl": "https://github.com/youngbi/vaxapp/releases/download/NewUpdate/TtsReader.apk",
     "latestVersionCodeiOs": 17,
     "latestVersionNameiOs": "1.0.17",
