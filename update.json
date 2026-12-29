@@ -1,6 +1,6 @@
 {
-  "latestVersionCode": 109,
-  "latestVersionName": "2.0.9",
+  "latestVersionCode": 108,
+  "latestVersionName": "2.0.8",
   "latestVersionCodeios": 108,
   "latestVersionNameios": "2.0.8",
   "releaseNotes": "- Thêm giọng Tts Vip online\n- Thêm thư viện lồng tiếng AI online\n- Lưu ý cài plugin rồi vào mục AI trong cài đặt để chọn\n- Fix lỗi một số nguồn phim",
