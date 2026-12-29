@@ -1,6 +1,6 @@
 {
-  "latestVersionCode": 108,
-  "latestVersionName": "2.0.8",
+  "latestVersionCode": 109,
+  "latestVersionName": "2.0.9",
   "latestVersionCodeios": 108,
   "latestVersionNameios": "2.0.8",
   "releaseNotes": "- Thêm giọng Tts Vip online\n- Thêm thư viện lồng tiếng AI online\n- Lưu ý cài plugin rồi vào mục AI trong cài đặt để chọn\n- Fix lỗi một số nguồn phim",
@@ -8,7 +8,7 @@
   "ApplereleaseNotes": "- Thêm giọng Tts Vip online\n- Thêm thư viện lồng tiếng AI online\n- Lưu ý cài plugin rồi vào mục AI trong cài đặt để chọn\n- Fix lỗi một số nguồn phim",
   "iosdownloadUrl": "https://github.com/youngbi/vaxapp/releases/download/NewUpdate/VaxPlayer.ipa",
   "CloseApp": 0,
-  "minSupportedVersionCode": 108,
+  "minSupportedVersionCode": 109,
   "minSupportedVersionCodeios": 108,
   "isAppActive": true,
   "vaxVersion": "1.1.2",
